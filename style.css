@@ -1,0 +1,38 @@
+/* Plain, old-school homepage style. */
+body {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  background: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+
+h1 { font-size: 30px; font-weight: bold; margin: 0 0 6px; }
+h2 { font-size: 22px; font-weight: bold; margin: 18px 0 8px; }
+p { margin: 0 0 10px; }
+hr { border: 0; border-top: 1px solid #999999; margin: 22px 0; }
+
+ul, ol { padding-left: 24px; margin: 0 0 10px; }
+li { margin-bottom: 10px; }
+
+.date { float: right; color: #555555; padding-left: 12px; }
+
+.top { border-collapse: collapse; }
+.top td { vertical-align: top; padding: 0; }
+.top-photo { padding-right: 24px !important; }
+.top-photo img { display: block; border: 1px solid #999999; }
+.nav { margin-top: 14px; }
+
+/* Phones: stack photo above the info */
+@media (max-width: 560px) {
+  .top, .top tbody, .top tr, .top td { display: block; }
+  .top-photo { padding: 0 0 14px !important; }
+  .top-photo img { width: 180px; height: auto; }
+  .date { float: none; display: block; padding: 0; }
+}
